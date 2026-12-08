@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>msg for dana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: sweet, girly, sunny, proud
+   IDEA a pastel beach-sunset postcard with her own cat holding her score sheet
+   PICTURE pink light-burst sky and sea with her cat peeking over a clipboard stamped PASSED
+   COLOUR blush pink ground, peach sunset, sea aqua, hot pink accent
+   TYPE Fredoka display + Nunito text
+   LAYOUT laptop: title in the sky on the left, cat photo and clipboard right; phone: title, picture, button */
+:root{color-scheme:light dark;--bg:light-dark(#fff7f9,#1d1428);--ink:light-dark(#4a1f3a,#fbe9f1);--soft:light-dark(#7d4a68,#d9b8cb);--pink:light-dark(#ff5c9a,#ff7fb2);--blush:light-dark(#ffe1ec,#2c1d3b);--sea:light-dark(#2fa3b5,#3cb6c8);--deep:light-dark(#1f7c94,#123c4f);--card:light-dark(#ffffff,#2a1c37);--line:light-dark(#ffd0e1,#45305a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fredoka,Nunito,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--pink)}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--pink);color:#fff;font:600 18px Fredoka,sans-serif;cursor:pointer;box-shadow:0 4px 0 #d93f7c;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:100svh;display:grid;align-items:center;background:repeating-conic-gradient(from 0deg at 72% 38%,rgba(255,255,255,.22) 0 5deg,transparent 5deg 13deg),radial-gradient(circle at 72% 38%,#fff3fb,#ffb8de 45%,#e9a9f2)}
+:root[data-theme=dark] .hero{background:repeating-conic-gradient(from 0deg at 72% 38%,rgba(255,255,255,.08) 0 5deg,transparent 5deg 13deg),radial-gradient(circle at 72% 38%,#8a3f86,#4e2463 50%,#2a1640)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{background:repeating-conic-gradient(from 0deg at 72% 38%,rgba(255,255,255,.08) 0 5deg,transparent 5deg 13deg),radial-gradient(circle at 72% 38%,#8a3f86,#4e2463 50%,#2a1640)}}
+.scene{position:absolute;inset:auto 0 0 0;width:100%;height:46%}
+.hearts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hearts use{animation:float 10s linear infinite}
+@keyframes float{0%{transform:translate(0,0);opacity:0}12%{opacity:.85}50%{transform:translate(18px,-150px)}88%{opacity:.7}100%{transform:translate(-10px,-300px);opacity:0}}
+.msg{align-self:start;padding-top:clamp(0px,2vw,24px)}
+.hero p.sig{font:700 clamp(20px,2vw,24px) Fredoka,sans-serif;margin-top:14px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,62px);color:#4a1f3a}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#5e2a4a;max-width:32em;margin-top:16px;font-weight:600}
+:root[data-theme=dark] .hero h1,:root[data-theme=dark] .hero p{color:#fff1f7}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1,:root:not([data-theme=light]) .hero p{color:#fff1f7}}
+.board{width:100%;max-width:470px;justify-self:center;filter:drop-shadow(0 16px 20px rgba(120,30,70,.22))}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.board{max-width:360px}.scene{height:38%}}
+</style>
+<header class="hero band" id="top">
+  <svg class="scene" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect y="150" width="1200" height="250" fill="#7fd3dc"/>
+    <rect y="150" width="1200" height="14" fill="#ffffff" opacity=".5"/>
+    <g fill="#ffffff" opacity=".45" id="glints"></g>
+    <path d="M0 300c150-30 300-20 450 0s300 30 450 5 200-25 300-10v105H0z" fill="#ffe7c7"/>
+    <path d="M0 296c150-30 300-20 450 0s300 30 450 5 200-25 300-10" fill="none" stroke="#fff" stroke-width="8" opacity=".8"/>
+  </svg>
+  <svg class="hearts" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><symbol id="ht" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></symbol></defs>
+    <g id="hg"></g>
+  </svg>
+  <div class="wrap">
+    <div class="msg">
+      <h1>A Message to YOU, MY LOVE!!!!!</h1>
+      <p>im so so happy you passed first try, and when you told me about teh fact that you also got hundred on all the quizzes and then bro nonchalantly hits the gym after that????? like ugh bro is so perfect im so proud of you, like who acc isn't guys??? You're so smart, funny, pretty, social and im so glad I had the privilege of meeting and becoming friends with someone like you! I love you so much and ik you'll do so great on your exams too ♥️</p>
+      <p class="sig">- your ugly buggly</p>
+    </div>
+    <svg class="board" viewBox="0 -110 420 750" role="img" aria-label="A photo of her grey cat peeking over a pink clipboard OSCE score sheet: passed first try, 100 on all the quizzes, a supervisor speech bubble saying such a great job and way ahead of the curve, and the Health Sci award, stamped PASSED, with a gold rosette reading Prettiest girl in the world">
+      <defs>
+        <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3162f"/><stop offset="1" stop-color="#4f0716"/></linearGradient>
+        <radialGradient id="gold" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffe9a3"/><stop offset="1" stop-color="#f0b43c"/></radialGradient>
+        <symbol id="tick" viewBox="0 0 24 24"><path d="M12 22s-9-5.6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.4-9 12-9 12z" fill="#ffe1ec" stroke="#ff5c9a" stroke-width="1.6"/><path d="M7.5 11.5l3 3 6-6" fill="none" stroke="#ff5c9a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      </defs>
+      <rect x="20" y="30" width="360" height="560" rx="26" fill="url(#bd)"/>
+      <rect x="40" y="30" width="320" height="10" rx="5" fill="#fff" opacity=".18"/>
+      <rect x="46" y="72" width="308" height="498" rx="10" fill="#fff"/>
+      <rect x="190" y="18" width="110" height="44" rx="14" fill="#e9dde0" stroke="#7a0f22" stroke-width="3"/>
+      <circle cx="245" cy="34" r="7" fill="#7a0f22"/>
+      <clipPath id="cc"><circle cx="100" cy="-20" r="76"/></clipPath>
+      <circle cx="100" cy="-20" r="86" fill="#7a0f22"/>
+      <circle cx="100" cy="-20" r="80" fill="#fff"/>
+      <image href="cat.jpg" x="-103" y="-128" width="354" height="252" clip-path="url(#cc)"/>
+      <g transform="translate(164 46)"><circle r="18" fill="#fff"/><path d="M0 9s-10-6-10-12a5 5 0 0 1 10-3 5 5 0 0 1 10 3c0 6-10 12-10 12z" fill="#ff5c9a"/></g>
+      <text x="70" y="116" font-family="Fredoka,sans-serif" font-weight="700" font-size="24" fill="#4a1f3a">OSCE score sheet</text>
+      <line x1="70" y1="138" x2="330" y2="138" stroke="#ffd0e1" stroke-width="2" stroke-dasharray="6 6"/>
+      <g font-family="Nunito,sans-serif" font-size="16" font-weight="700" fill="#4a1f3a">
+        <use href="#tick" x="68" y="154" width="26" height="26"/><text x="106" y="173">Passed first try</text>
+        <use href="#tick" x="68" y="200" width="26" height="26"/><text x="106" y="219">100 on all the quizzes</text>
+      </g>
+      <path d="M84 244h232a18 18 0 0 1 18 18v80a18 18 0 0 1-18 18H120l-26 20 4-20H84a18 18 0 0 1-18-18v-80a18 18 0 0 1 18-18z" fill="#ffe1ec" stroke="#ff8fbb" stroke-width="2"/>
+      <g font-family="Nunito,sans-serif" font-size="14.5" font-weight="700" fill="#4a1f3a">
+        <text x="82" y="268">Such a great job, Dana! You</text>
+        <text x="82" y="287">passed so easily, and your</text>
+        <text x="82" y="306">understanding is way beyond</text>
+        <text x="82" y="325">where it should be for a first</text>
+        <text x="82" y="344">try. So ahead of the curve! 😘</text>
+      </g>
+      <text x="84" y="400" font-family="Nunito,sans-serif" font-size="14" font-weight="800" fill="#7a0f22">Supervisor</text>
+      <g font-family="Nunito,sans-serif" font-size="16" font-weight="700" fill="#4a1f3a">
+        <use href="#tick" x="68" y="420" width="26" height="26"/><text x="106" y="439">Health Sci award</text>
+      </g>
+      <g transform="rotate(-9 168 508)">
+        <rect x="76" y="476" width="184" height="62" rx="31" fill="none" stroke="#ff5c9a" stroke-width="4"/>
+        <text x="168" y="518" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="30" letter-spacing="2" fill="#ff5c9a">PASSED</text>
+        <path d="M244 480s-8-5-8-10a4 4 0 0 1 8-2 4 4 0 0 1 8 2c0 5-8 10-8 10z" fill="#ff5c9a"/>
+      </g>
+      <g transform="translate(336 498) scale(1.15)">
+        <path d="M-26 20l-14 70 22-14 12 24 12-62z" fill="#5cc3cf"/>
+        <path d="M26 20l14 70-22-14-12 24-12-62z" fill="#2fa3b5"/>
+        <g id="pet"></g>
+        <circle r="40" fill="url(#gold)" stroke="#e0a028" stroke-width="2"/>
+        <circle r="36" fill="none" stroke="#fff6d6" stroke-width="1.6" stroke-dasharray="3 4"/>
+        <g text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="12" fill="#7a4a00">
+          <text y="-9">Prettiest</text>
+          <text y="5">girl in the</text>
+          <text y="19">world</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}</style>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script>
+{
+  const petals = (g, n, r, w, fill) => {
+    let s = '';
+    for (let i = 0; i < n; i++) s += `<ellipse cx="0" cy="${-r}" rx="${w}" ry="${w * 1.5}" fill="${fill}" transform="rotate(${i * 360 / n})"/>`;
+    g.innerHTML = s;
+  };
+  petals(document.getElementById('pet'), 14, 42, 11, '#ffb3cf');
+
+  let gl = '', seed = 7;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  for (let i = 0; i < 26; i++) gl += `<rect x="${(rnd() * 1200).toFixed(0)}" y="${(175 + rnd() * 110).toFixed(0)}" width="${(20 + rnd() * 50).toFixed(0)}" height="4" rx="2"/>`;
+  document.getElementById('glints').innerHTML = gl;
+
+  let hs = '';
+  const hc = ['#ff5c9a', '#ff8fbb', '#ffffff', '#d58bea'];
+  for (let i = 0; i < 40; i++) {
+    const x = 520 + rnd() * 680, y = 180 + rnd() * 480, sz = 12 + rnd() * 22;
+    const dur = 8 + rnd() * 7, del = rnd() * dur;
+    hs += `<use href="#ht" x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${sz.toFixed(0)}" height="${sz.toFixed(0)}" fill="${hc[i % 4]}" opacity=".6" style="animation-duration:${dur.toFixed(1)}s;animation-delay:-${del.toFixed(1)}s"/>`;
+  }
+  document.getElementById('hg').innerHTML = hs;
+
+  const cv = document.getElementById('fx');
+  const ctx = cv.getContext('2d');
+  const colors = ['#ff5c9a', '#ffb3cf', '#ffd36b', '#7fd3dc', '#ffad62', '#ffffff'];
+  let parts = [], raf = 0;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const size = () => { const d = devicePixelRatio || 1; cv.width = innerWidth * d; cv.height = innerHeight * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  size();
+  addEventListener('resize', size);
+  const heart = (s) => { ctx.beginPath(); ctx.moveTo(0, s * .3); ctx.bezierCurveTo(-s, -s * .4, -s * .4, -s, 0, -s * .4); ctx.bezierCurveTo(s * .4, -s, s, -s * .4, 0, s * .3); ctx.fill(); };
+  const burst = () => {
+    if (still) return;
+    for (let i = 0; i < 160; i++) parts.push({
+      x: Math.random() * innerWidth, y: -20 - Math.random() * innerHeight * 0.5,
+      vx: (Math.random() - 0.5) * 2.4, vy: 2 + Math.random() * 3,
+      w: 6 + Math.random() * 7, h: 10 + Math.random() * 9,
+      r: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.3,
+      c: colors[i % colors.length], sway: Math.random() * 6.28, hrt: i % 4 === 0
+    });
+    if (!raf) raf = requestAnimationFrame(tick);
+  };
+  const tick = () => {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    parts = parts.filter(p => p.y < innerHeight + 30);
+    for (const p of parts) {
+      p.sway += 0.05; p.x += p.vx + Math.sin(p.sway) * 0.8; p.y += p.vy; p.r += p.vr;
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c;
+      if (p.hrt) heart(p.h); else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore();
+    }
+    raf = parts.length ? requestAnimationFrame(tick) : 0;
+    if (!raf) ctx.clearRect(0, 0, innerWidth, innerHeight);
+  };
+  document.querySelectorAll('[data-party]').forEach(b => b.addEventListener('click', burst));
+  setTimeout(burst, 400);
+}
+</script>
+</body>
+</html>
